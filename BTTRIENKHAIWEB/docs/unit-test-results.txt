@@ -1,0 +1,506 @@
+
+> trung-tam-tin-hoc-api@1.0.0 test:unit
+> node --test tests/unit.test.js
+
+TAP version 13
+# Subtest: sample courses contain exactly the six required fields and correct types
+ok 1 - sample courses contain exactly the six required fields and correct types
+  ---
+  duration_ms: 3.553052
+  type: 'test'
+  ...
+# Subtest: sample data includes open and closed courses
+ok 2 - sample data includes open and closed courses
+  ---
+  duration_ms: 0.196695
+  type: 'test'
+  ...
+# Subtest: sample data is immutable
+ok 3 - sample data is immutable
+  ---
+  duration_ms: 0.659883
+  type: 'test'
+  ...
+# Subtest: center includes all four contact fields as nonempty strings
+ok 4 - center includes all four contact fields as nonempty strings
+  ---
+  duration_ms: 0.211931
+  type: 'test'
+  ...
+# Subtest: parseStatus accepts undefined
+ok 5 - parseStatus accepts undefined
+  ---
+  duration_ms: 0.117389
+  type: 'test'
+  ...
+# Subtest: parseStatus accepts "true"
+ok 6 - parseStatus accepts "true"
+  ---
+  duration_ms: 0.100244
+  type: 'test'
+  ...
+# Subtest: parseStatus accepts "false"
+ok 7 - parseStatus accepts "false"
+  ---
+  duration_ms: 0.119523
+  type: 'test'
+  ...
+# Subtest: parseStatus accepts "TRUE"
+ok 8 - parseStatus accepts "TRUE"
+  ---
+  duration_ms: 0.056069
+  type: 'test'
+  ...
+# Subtest: parseStatus accepts " FaLsE "
+ok 9 - parseStatus accepts " FaLsE "
+  ---
+  duration_ms: 0.206784
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects ""
+ok 10 - parseStatus rejects ""
+  ---
+  duration_ms: 0.411279
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects "1"
+ok 11 - parseStatus rejects "1"
+  ---
+  duration_ms: 0.124859
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects "yes"
+ok 12 - parseStatus rejects "yes"
+  ---
+  duration_ms: 0.842158
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects "invalid"
+ok 13 - parseStatus rejects "invalid"
+  ---
+  duration_ms: 0.101978
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects true
+ok 14 - parseStatus rejects true
+  ---
+  duration_ms: 0.04936
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects false
+ok 15 - parseStatus rejects false
+  ---
+  duration_ms: 0.040662
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects ["true","false"]
+ok 16 - parseStatus rejects ["true","false"]
+  ---
+  duration_ms: 0.041799
+  type: 'test'
+  ...
+# Subtest: parseStatus rejects {}
+ok 17 - parseStatus rejects {}
+  ---
+  duration_ms: 0.093831
+  type: 'test'
+  ...
+# Subtest: parseCourseId accepts 1
+ok 18 - parseCourseId accepts 1
+  ---
+  duration_ms: 0.122214
+  type: 'test'
+  ...
+# Subtest: parseCourseId accepts 8
+ok 19 - parseCourseId accepts 8
+  ---
+  duration_ms: 0.050346
+  type: 'test'
+  ...
+# Subtest: parseCourseId accepts 999999
+ok 20 - parseCourseId accepts 999999
+  ---
+  duration_ms: 0.030965
+  type: 'test'
+  ...
+# Subtest: parseCourseId accepts 9007199254740991
+ok 21 - parseCourseId accepts 9007199254740991
+  ---
+  duration_ms: 0.032626
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "abc"
+ok 22 - parseCourseId rejects "abc"
+  ---
+  duration_ms: 0.077705
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "1abc"
+ok 23 - parseCourseId rejects "1abc"
+  ---
+  duration_ms: 0.046223
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "0"
+ok 24 - parseCourseId rejects "0"
+  ---
+  duration_ms: 0.041652
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "-1"
+ok 25 - parseCourseId rejects "-1"
+  ---
+  duration_ms: 0.037756
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "1.5"
+ok 26 - parseCourseId rejects "1.5"
+  ---
+  duration_ms: 0.036577
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "1e2"
+ok 27 - parseCourseId rejects "1e2"
+  ---
+  duration_ms: 0.036917
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "01"
+ok 28 - parseCourseId rejects "01"
+  ---
+  duration_ms: 0.035514
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "+1"
+ok 29 - parseCourseId rejects "+1"
+  ---
+  duration_ms: 0.036775
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects " 1"
+ok 30 - parseCourseId rejects " 1"
+  ---
+  duration_ms: 0.152197
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects ""
+ok 31 - parseCourseId rejects ""
+  ---
+  duration_ms: 0.065003
+  type: 'test'
+  ...
+# Subtest: parseCourseId rejects "9007199254740992"
+ok 32 - parseCourseId rejects "9007199254740992"
+  ---
+  duration_ms: 0.042424
+  type: 'test'
+  ...
+# Subtest: search trims whitespace and ignores case
+ok 33 - search trims whitespace and ignores case
+  ---
+  duration_ms: 0.170013
+  type: 'test'
+  ...
+# Subtest: search normalizes decomposed Unicode
+ok 34 - search normalizes decomposed Unicode
+  ---
+  duration_ms: 0.230288
+  type: 'test'
+  ...
+# Subtest: parseSearchName rejects undefined
+ok 35 - parseSearchName rejects undefined
+  ---
+  duration_ms: 0.069532
+  type: 'test'
+  ...
+# Subtest: parseSearchName rejects ""
+ok 36 - parseSearchName rejects ""
+  ---
+  duration_ms: 0.039459
+  type: 'test'
+  ...
+# Subtest: parseSearchName rejects "   "
+ok 37 - parseSearchName rejects "   "
+  ---
+  duration_ms: 0.086704
+  type: 'test'
+  ...
+# Subtest: parseSearchName rejects ["React","Python"]
+ok 38 - parseSearchName rejects ["React","Python"]
+  ---
+  duration_ms: 0.062588
+  type: 'test'
+  ...
+# Subtest: parseSearchName rejects 42
+ok 39 - parseSearchName rejects 42
+  ---
+  duration_ms: 0.060777
+  type: 'test'
+  ...
+# Subtest: parseSearchName rejects {}
+ok 40 - parseSearchName rejects {}
+  ---
+  duration_ms: 0.0658
+  type: 'test'
+  ...
+# Subtest: listCourses returns all courses when status is omitted
+ok 41 - listCourses returns all courses when status is omitted
+  ---
+  duration_ms: 0.163442
+  type: 'test'
+  ...
+# Subtest: listCourses returns only open courses
+ok 42 - listCourses returns only open courses
+  ---
+  duration_ms: 0.118375
+  type: 'test'
+  ...
+# Subtest: listCourses returns only closed courses
+ok 43 - listCourses returns only closed courses
+  ---
+  duration_ms: 0.107503
+  type: 'test'
+  ...
+# Subtest: filtered lists do not mutate the original data
+ok 44 - filtered lists do not mutate the original data
+  ---
+  duration_ms: 0.096367
+  type: 'test'
+  ...
+# Subtest: getCourseById returns the expected course
+ok 45 - getCourseById returns the expected course
+  ---
+  duration_ms: 0.158977
+  type: 'test'
+  ...
+# Subtest: getCourseById also returns closed courses
+ok 46 - getCourseById also returns closed courses
+  ---
+  duration_ms: 0.081237
+  type: 'test'
+  ...
+# Subtest: a valid but nonexistent id returns 404
+ok 47 - a valid but nonexistent id returns 404
+  ---
+  duration_ms: 0.620553
+  type: 'test'
+  ...
+# Subtest: an invalid id returns 400 instead of 404
+ok 48 - an invalid id returns 400 instead of 404
+  ---
+  duration_ms: 0.119579
+  type: 'test'
+  ...
+# Subtest: React search returns both matching courses
+ok 49 - React search returns both matching courses
+  ---
+  duration_ms: 0.159113
+  type: 'test'
+  ...
+# Subtest: mixed-case search returns identical results
+ok 50 - mixed-case search returns identical results
+  ---
+  duration_ms: 0.130852
+  type: 'test'
+  ...
+# Subtest: leading and trailing search spaces are ignored
+ok 51 - leading and trailing search spaces are ignored
+  ---
+  duration_ms: 0.069743
+  type: 'test'
+  ...
+# Subtest: search matches substrings rather than only full names
+ok 52 - search matches substrings rather than only full names
+  ---
+  duration_ms: 0.069211
+  type: 'test'
+  ...
+# Subtest: search supports accented Vietnamese and Unicode normalization
+ok 53 - search supports accented Vietnamese and Unicode normalization
+  ---
+  duration_ms: 0.07309
+  type: 'test'
+  ...
+# Subtest: search does not silently remove Vietnamese diacritics
+ok 54 - search does not silently remove Vietnamese diacritics
+  ---
+  duration_ms: 0.076655
+  type: 'test'
+  ...
+# Subtest: search can be combined with open status
+ok 55 - search can be combined with open status
+  ---
+  duration_ms: 0.065432
+  type: 'test'
+  ...
+# Subtest: search can be combined with closed status
+ok 56 - search can be combined with closed status
+  ---
+  duration_ms: 0.059042
+  type: 'test'
+  ...
+# Subtest: an unmatched search returns an empty list
+ok 57 - an unmatched search returns an empty list
+  ---
+  duration_ms: 0.051059
+  type: 'test'
+  ...
+# Subtest: invalid status is rejected during search too
+ok 58 - invalid status is rejected during search too
+  ---
+  duration_ms: 0.065109
+  type: 'test'
+  ...
+# Subtest: health controller responds with 200 and an active message
+ok 59 - health controller responds with 200 and an active message
+  ---
+  duration_ms: 0.126294
+  type: 'test'
+  ...
+# Subtest: center controller responds with the contact data
+ok 60 - center controller responds with the contact data
+  ---
+  duration_ms: 0.067619
+  type: 'test'
+  ...
+# Subtest: list controller wraps data and the correct total
+ok 61 - list controller wraps data and the correct total
+  ---
+  duration_ms: 0.154659
+  type: 'test'
+  ...
+# Subtest: detail controller returns the matching numeric id
+ok 62 - detail controller returns the matching numeric id
+  ---
+  duration_ms: 0.077486
+  type: 'test'
+  ...
+# Subtest: search controller returns successful empty data for no matches
+ok 63 - search controller returns successful empty data for no matches
+  ---
+  duration_ms: 0.225511
+  type: 'test'
+  ...
+# Subtest: detail controller propagates a not-found error
+ok 64 - detail controller propagates a not-found error
+  ---
+  duration_ms: 0.096132
+  type: 'test'
+  ...
+# Subtest: notFound returns a JSON error envelope
+ok 65 - notFound returns a JSON error envelope
+  ---
+  duration_ms: 0.198068
+  type: 'test'
+  ...
+# Subtest: error middleware preserves expected errors without a stack trace
+ok 66 - error middleware preserves expected errors without a stack trace
+  ---
+  duration_ms: 0.131327
+  type: 'test'
+  ...
+# Subtest: malformed URL errors produce JSON 400
+ok 67 - malformed URL errors produce JSON 400
+  ---
+  duration_ms: 0.122252
+  type: 'test'
+  ...
+# Subtest: unexpected errors produce a generic JSON 500 without exposing internals
+ok 68 - unexpected errors produce a generic JSON 500 without exposing internals
+  ---
+  duration_ms: 0.502627
+  type: 'test'
+  ...
+# Subtest: errors after headers have been sent are forwarded to Express
+ok 69 - errors after headers have been sent are forwarded to Express
+  ---
+  duration_ms: 0.088702
+  type: 'test'
+  ...
+# Subtest: CORS allows public GET requests to continue
+ok 70 - CORS allows public GET requests to continue
+  ---
+  duration_ms: 0.087959
+  type: 'test'
+  ...
+# Subtest: CORS preflight returns 204 without running route handlers
+ok 71 - CORS preflight returns 204 without running route handlers
+  ---
+  duration_ms: 0.054948
+  type: 'test'
+  ...
+# Subtest: port defaults to 3000
+ok 72 - port defaults to 3000
+  ---
+  duration_ms: 0.09224
+  type: 'test'
+  ...
+# Subtest: port accepts 1
+ok 73 - port accepts 1
+  ---
+  duration_ms: 0.112412
+  type: 'test'
+  ...
+# Subtest: port accepts 3000
+ok 74 - port accepts 3000
+  ---
+  duration_ms: 0.034576
+  type: 'test'
+  ...
+# Subtest: port accepts 10000
+ok 75 - port accepts 10000
+  ---
+  duration_ms: 0.033795
+  type: 'test'
+  ...
+# Subtest: port accepts 65535
+ok 76 - port accepts 65535
+  ---
+  duration_ms: 0.032345
+  type: 'test'
+  ...
+# Subtest: port rejects ""
+ok 77 - port rejects ""
+  ---
+  duration_ms: 0.062097
+  type: 'test'
+  ...
+# Subtest: port rejects "0"
+ok 78 - port rejects "0"
+  ---
+  duration_ms: 0.038958
+  type: 'test'
+  ...
+# Subtest: port rejects "-1"
+ok 79 - port rejects "-1"
+  ---
+  duration_ms: 0.072941
+  type: 'test'
+  ...
+# Subtest: port rejects "65536"
+ok 80 - port rejects "65536"
+  ---
+  duration_ms: 0.045499
+  type: 'test'
+  ...
+# Subtest: port rejects "3000abc"
+ok 81 - port rejects "3000abc"
+  ---
+  duration_ms: 0.043538
+  type: 'test'
+  ...
+# Subtest: port rejects "1.5"
+ok 82 - port rejects "1.5"
+  ---
+  duration_ms: 0.042532
+  type: 'test'
+  ...
+1..82
+# tests 82
+# suites 0
+# pass 82
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 183.827373

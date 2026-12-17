@@ -1,0 +1,39 @@
+BAI TAP: TRIEN KHAI BACKEND TRUNG TAM TIN HOC
+Mon: Cac cong nghe phan mem moi
+
+Ho ten: [TU DIEN]
+MSSV: [TU DIEN]
+Lop: [TU DIEN]
+
+GitHub repository: [CHUA TAO - DIEN URL THUC TE SAU KHI PUSH]
+Backend Render: [CHUA TRIEN KHAI - DIEN URL THUC TE KHI LIVE]
+Ngay trien khai: [TU DIEN SAU KHI TRIEN KHAI]
+
+TRANG THAI BAN GIAO
+- Da co ma nguon 5 chuc nang theo de.
+- Da dat 82/82 unit tests va kiem tra cu phap 18/18 tep JavaScript.
+- Chua chay HTTP tests / Postman: moi truong tao bai khong tai duoc Express.
+- Chua push GitHub, chua deploy Render, chua kiem tra API Internet.
+
+CAC VIEC CAN HOAN TAT
+[ ] npm install thanh cong va giu package-lock.json
+[ ] npm test thanh cong
+[ ] Kiem thu Postman tren localhost va luu minh chung
+[ ] Push ma nguon + lockfile len GitHub
+[ ] Deploy Render thanh cong (Live)
+[ ] Kiem thu Postman qua URL Internet va luu minh chung
+[ ] Dien 2 URL thuc te o tren va trong bao cao
+
+Endpoint can kiem tra:
+GET /health
+GET /api/center
+GET /api/courses
+GET /api/courses?status=true
+GET /api/courses/1
+GET /api/courses/999999
+GET /api/courses/search?name=React
+GET /api/courses/search?name=rEaCt
+
+Huong dan: README.md va docs/HUONG_DAN_TRIEN_KHAI.md
+Bao cao: docs/BAO_CAO_BAI_LAM.md
+Ket qua da chay: docs/KET_QUA_KIEM_THU.md

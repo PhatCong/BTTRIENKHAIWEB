@@ -1,0 +1,12 @@
+# The repository root must contain this file and package.json.
+services:
+  - type: web
+    name: trung-tam-tin-hoc-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
